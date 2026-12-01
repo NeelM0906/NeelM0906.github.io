@@ -12,8 +12,8 @@
     <a class="skip" href="#work">Skip to things I’ve built</a>
 
     <header>
-      <h1>Hi, I’m Neelanjan.</h1>
-      <p class="intro">Professionally, I build agents and make them reliable, accessible, and cheap enough for anyone to use. Unprofessionally, I break things to see how they work, and occasionally put them back together better.</p>
+      <h1>Hi, I’m Neel.</h1>
+      <p class="intro">I’m fascinated by all things “computer”. Lately that mostly means agents: building them, breaking them, and making them reliable and cheap enough for anyone to use, while hoping we don’t end up in a Skynet situation.</p>
       <p class="intro">Most recently, I was the lead engineer at ACTi, where I built OLYMPUS, an agentic legal platform, from the ground up, and worked on post-training and the harnesses that make models do real work.</p>
       <p class="intro">Before that I was at GAIFE and Hotpot.ai. On the side, I squeeze big models onto small machines and write the occasional CUDA kernel.</p>
       <p class="links">
@@ -33,9 +33,9 @@
 
         <article class="project">
           <h3><a href="https://github.com/NeelM0906/Mference">Mference</a></h3>
-          <p class="pitch">A Swift and Metal engine that runs mixture-of-experts models larger than a Mac’s RAM, by keeping shared weights in memory and streaming the experts each token needs from SSD.</p>
+          <p class="pitch">A native Mac app for private, on-device AI: chat with your files, calendar and notes, record and summarize meetings, and find files by what is in them. It runs on its own Swift and Metal engine, which streams the experts of large mixture-of-experts models from SSD so they run on Macs with less RAM than the model needs, and uses Apple Foundation Models when a bigger model isn’t needed.</p>
           <p class="metric">Qwen 3.6 (35B) decodes at 23.5–29.3 tok/s in about 1.45 GB, measured on a 24 GB M5.</p>
-          <p class="stack">Swift, Metal, custom .gturbo format, OpenAI-compatible server, Open WebUI. Source release for Apple Silicon; site at neelm0906.github.io/Mference.</p>
+          <p class="stack">SwiftUI, Swift, Metal, in-process llama.cpp for GGUF, OpenAI-compatible local API, Apple Foundation Models. Site at neelm0906.github.io/Mference.</p>
         </article>
 
         <article class="project">
@@ -66,12 +66,6 @@
           <p class="stack">CUDA, Python judge harness. Challenge closed 4 Nov 2026.</p>
         </article>
 
-        <article class="project">
-          <h3>WindowsFinder</h3>
-          <p class="pitch">A Windows app and CLI that searches files by what’s in them, not just by name: keyword plus semantic hybrid search, with OCR and multilingual support.</p>
-          <p class="metric">On a 140-query eval (125 with an answer), hybrid search reached nDCG@10 0.888 and recall@10 0.960; median latency in that run was 175 ms.</p>
-          <p class="stack">Rust, Tauri, Svelte, tantivy BM25, EmbeddingGemma 2 via llama.cpp Vulkan.</p>
-        </article>
 
         <article class="project">
           <h3>paper2video</h3>
